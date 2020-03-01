@@ -3,7 +3,7 @@
 
 Here we use PSR.Its like to PSR but slightly have difference.
 
-**Coding standerd we will follow**
+Coding standerd we will follow
 
 It will likely to PSR .But Slightly have some differenc.These are:
 •	Replace \ in namespaces with directory separator /
